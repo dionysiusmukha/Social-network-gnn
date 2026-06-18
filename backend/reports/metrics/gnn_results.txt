@@ -1,0 +1,41 @@
+Dataset: Facebook SNAP ego networks
+
+Graph:
+Nodes: 4039
+Edges: 88234
+Connected: True
+
+PyTorch Geometric:
+Node feature matrix: x=[4039, 3]
+Edge index: edge_index=[2, 176468]
+
+Model:
+GraphSAGE
+Task: link prediction
+Node features:
+- normalized degree
+- clustering coefficient
+- PageRank
+
+Training:
+Epochs: 50
+Hidden channels: 64
+Optimizer: Adam
+Loss: BCEWithLogitsLoss
+
+Final test metrics:
+Test Loss: 0.5312
+Test AUC: 0.8130
+Test AP: 0.8246
+
+Example recommendations for node 0:
+1. recommended_user_id=1912, score=0.9549
+2. recommended_user_id=3437, score=0.9451
+3. recommended_user_id=1684, score=0.9440
+4. recommended_user_id=2543, score=0.9401
+5. recommended_user_id=2347, score=0.9400
+6. recommended_user_id=1941, score=0.9349
+7. recommended_user_id=2266, score=0.9317
+8. recommended_user_id=1985, score=0.9312
+9. recommended_user_id=2233, score=0.9303
+10. recommended_user_id=2142, score=0.9295

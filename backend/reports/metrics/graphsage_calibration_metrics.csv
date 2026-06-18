@@ -1,0 +1,2 @@
+random_seed,bin_count,test_pairs,positive_pairs,negative_pairs,test_loss,brier_score,ece,mean_probability,min_probability,max_probability,probability_std,saturated_probability_count,saturated_probability_share
+42,10,17646,8823,8823,0.16488897800445557,0.04452531039714813,0.018062511458992958,0.49170586466789246,1.5539546012830206e-16,0.9992280006408691,0.4482901990413666,2103,0.11917715062903775
